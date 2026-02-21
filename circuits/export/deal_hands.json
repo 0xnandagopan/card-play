@@ -1,0 +1,27 @@
+{
+  "noir_version": "1.0.0-beta.6+e796dfd67726cbc28eb9991782533b211025928d",
+  "hash": "14080271756957570588",
+  "abi": {
+    "parameters": [
+      {
+        "name": "shuffled_deck",
+        "type": { "kind": "array", "length": 108, "type": { "kind": "field" } },
+        "visibility": "private"
+      }
+    ],
+    "return_type": {
+      "abi_type": {
+        "kind": "array",
+        "length": 4,
+        "type": { "kind": "array", "length": 7, "type": { "kind": "field" } }
+      },
+      "visibility": "private"
+    },
+    "error_types": {}
+  },
+  "bytecode": "H4sIAAAAAAAA/9XZVW/bYBSH8aRjZmbmzY7txB4zM/PWrM6oYygz5Gv3+aupWqmXPb04ln7KXaTHTuz3PS4Wxo86thamH02Nz/ONzygox3FeKeVhFDYHpayaJkGcVMtpmIZJmrSU0ijK0zitZNWsEmRhHOVhLcmiWjB+TP2uYGZH2Gr3XcFsNhcNm785aW4ybP7upHmOYfMPJ81zDZt/OmmeZ9j8y0nzfMPm306aFxg2/3HSvNCw+a+T5kWGzf+cNC82bP7vpHmJYXObk+alhs3tTpqXGTZ3OGlebtjc6aR5hWFzl5PmlYbN3U6aVxk29zhpXm3Y3OukeY1hc5+T5rWGzf1OmtcZNg84aV5v2DzopHmDYfOQk+aNhs3DTpo3GTaPOGnebNg86qR5i2Fz3bi5dUp3sdGuebzm05rXan6peZ7mW5r3aP6heYD2x9ovav+k/YTW11pvav2l9Yiez3pe6f6t+5n+3/q96/rrfOid2TZsxw7sxC7sxh7sxT7sxwEcxCEcxhEcxTEcxwmdC4Qo6XohRoIyKkiR4SRO4TTO4CzONc7pBVzEJVzGFVzFNVzHDdzELdzGHdzFPdzHAzzEIzzGEzzFMzzHC7zEK7zGG7zFO7xHM6r4gBbkqOEjPuEzvuBrYfKYePeo66h3XHrno3cgeiegGblmxpqhaqaoGZtmTprBaCahPbr2rNrDaU+jNb7WvFoD9kNrBD0z9QzRPVX3GP3n6oXpxxgPDZ/MEB0AAA==",
+  "debug_symbols": "pZBBCoMwEEXvknUWFbW1XqUUiXGUwJCEMRGKePeOotYWuihdTf68/LeYUTRQx64ytnW9KG+jqMkgmq5Cp1UwzvJ2nKTYYhUIgFfiwLnlFYENorQRUYpBYVw+9V7ZZQZFTE9SgG14srA1CPNrkq/26Xs1KbLr2k6KS7YL8h8Mab4bsvPfhvTNcOektKHPuw2KjKoR1thGqw80PPxGtrt7chqaSDCbFsbuJw==",
+  "file_map": {},
+  "names": ["deal_hands"],
+  "brillig_names": []
+}

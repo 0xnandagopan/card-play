@@ -3,8 +3,6 @@
 /aggregations
 /payloads_and_respones
 
-/circuits/export
-
 /circuits/target/*.hex
 /circuits/target/*_publicInputs.json
 /circuits/target/*_vk.hex
